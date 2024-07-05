@@ -3,9 +3,9 @@
 ```python
 from dataclasses import dataclass
 
-from mediator.entities import Event
-from mediator.interfaces.handlers import IEventHandler
-from mediator.observers import EventObserverImpl
+from meator.entities import Event
+from meator.interfaces.handlers import IEventHandler
+from meator.observers import EventObserverImpl
 
 
 @dataclass
