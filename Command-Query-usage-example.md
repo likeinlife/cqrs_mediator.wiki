@@ -1,3 +1,9 @@
+# Base
+
+Command and Query inherit same Dispatcher, so have similar syntax.
+
+# Example
+
 ```python
 from dataclasses import dataclass
 
