@@ -25,5 +25,5 @@ async def main():
 
     c.register(IntCommand, IntCommandHandler())
 
-    c.handle(IntCommand(1))
+    await c.handle(IntCommand(1))
 ```
