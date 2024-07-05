@@ -7,9 +7,9 @@ Command and Query inherit same Dispatcher, so have similar syntax.
 ```python
 from dataclasses import dataclass
 
-from mediator.dispatchers import CommandDispatcherImpl
-from mediator.entities import Command
-from mediator.interfaces.handlers import ICommandHandler
+from meator.dispatchers import CommandDispatcherImpl
+from meator.entities import Command
+from meator.interfaces.handlers import ICommandHandler
 
 @dataclass
 class IntCommand(Command[int]):
