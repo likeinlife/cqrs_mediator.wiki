@@ -8,7 +8,7 @@ Additionally, the Dispatcher returns a result.
 
 `Observer` - an entity that allows registering multiple handlers for a single request. 
 If no registered handlers are found for the request, the program will continue execution. 
-It is worth noting that the Observer does not return the execution result.
+The Observer does not return the execution result.
 
 Based on the `Dispatcher`, the following are built:
 1. `QueryDispatcher`
