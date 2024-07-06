@@ -7,7 +7,11 @@ Middlewares executes for every request.
 Middleware MUST execute and return `call_next`.
 
 ```python
+from meator.interfaces.handlers.request import IHandler
+from meator.interfaces.middleware import IMiddleware
+
+
 class SimpleMiddleware(IMiddleware):
-    async def __call__(self, call_next: CallNextType, request: Request):
+    async def __call__(self, call_next: IHandler, request: Request):
         return await call_next(request)
 ```
